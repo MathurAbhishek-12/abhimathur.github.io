@@ -196,7 +196,7 @@ button:focus-visible{outline:2px solid var(--line);outline-offset:2px}
  },
  "about": {
   "headline": "I turn Workday data and integrations into systems leaders can trust.",
-  "intro": "I work where enterprise software, data and operations meet. At Santa Cruz METRO I lead Workday across HCM, Finance, Payroll, Benefits and Procurement: integrations with the bank, tax agencies and benefits providers, governed reporting in Prism Analytics and Tableau, security, and twice-yearly releases. My work at METRO has saved the agency more than $500,000, including about $475,000 between September 2025 and August 2026.\nI came to business systems through data. I have built data pipelines, trained deep learning models for computer vision, and worked in supply chain, and I bring that analytical habit to every system I run. I hold an MS in Engineering Management from Northeastern University and am pursuing a Doctor of Business Administration in IT Management at Westcliff University.",
+  "intro": "I work where enterprise software, data and operations meet. At Santa Cruz METRO I lead Workday across HCM, Finance, Payroll, Benefits and Procurement: integrations with the bank, tax agencies and benefits providers, governed reporting in Prism Analytics and Tableau, security, and twice-yearly releases.\nI came to business systems through data. I have built data pipelines, trained deep learning models for computer vision, and worked in supply chain, and I bring that analytical habit to every system I run. I hold an MS in Engineering Management from Northeastern University and am pursuing a Doctor of Business Administration in IT Management at Westcliff University.",
   "goals": "My goal is to grow from running enterprise systems into leading IT strategy: setting the technology direction for public-sector and mission-driven organizations, and using my doctoral training to make technology decisions that are measurable, well documented and built around the people who use them."
  },
  "education": [
@@ -224,7 +224,7 @@ button:focus-visible{outline:2px solid var(--line);outline-offset:2px}
    "when": "Oct 2024 to present",
    "title": "Business Systems Programs Manager",
    "place": "Santa Cruz Metropolitan Transit District · Santa Cruz, CA",
-   "note": "Lead Workday across HCM, Finance, Payroll, Benefits and Procurement, saving the agency more than $500,000 (about $475,000 of it between Sep 2025 and Aug 2026). Build and maintain integrations with Wells Fargo (Positive Pay), CalPERS, tax agencies and Lincoln, including the annual W-2 (EFW2) file and quarterly payroll tax filings, with zero payroll defects across 26 biweekly cycles. Built Prism Analytics pipelines, 100+ governed reports and Tableau dashboards that cut ad-hoc data requests by about 35%. Lead twice-yearly Workday releases and the security model, and mentor 2 analysts."
+   "note": "Lead Workday across HCM, Finance, Payroll, Benefits and Procurement. Build and maintain integrations with Wells Fargo (Positive Pay), CalPERS, tax agencies and Lincoln, including the annual W-2 (EFW2) file and quarterly payroll tax filings, with zero payroll defects across 26 biweekly cycles. Built Prism Analytics pipelines, 100+ governed reports and Tableau dashboards that cut ad-hoc data requests by about 35%. Lead twice-yearly Workday releases and the security model."
   },
   {
    "when": "Sep 2024 to Oct 2024",
@@ -387,6 +387,22 @@ button:focus-visible{outline:2px solid var(--line);outline-offset:2px}
  ],
  "cases": [
   {
+   "tag": "Workday Payroll · Deductions · CalPERS 457",
+   "title": "Custom limit for the 457 special catch-up",
+   "problem": "Employees using the CalPERS 457 Special Pretax catch-up needed a different contribution limit than Workday's delivered calculation provides, and the delivered limit cannot be edited. A temporary manual fix was covering the affected employee.",
+   "approach": "Clarified the eligibility rules with HR, then built a custom limit lookup modeled on the existing contribution-limit table, so the special catch-up limit is applied automatically. Tested it in Sandbox before moving it to Production.",
+   "result": "The special catch-up limit has run in Production since December 2026, replacing the temporary manual fix. Next: the same approach for the age 60–63 catch-up on the 457 Pretax and Roth limits.",
+   "lesson": "When a delivered calculation can't be changed, a custom lookup that follows an existing pattern is easier for the next admin to understand and audit."
+  },
+  {
+   "tag": "Workday Absence · HR policy · SOP",
+   "title": "Prorated time off for mid-year promotions, with an SOP",
+   "problem": "Employees promoted into management partway through the year were not receiving their prorated Admin and Floating holiday time off in Workday, so HR had to catch and correct each case by hand.",
+   "approach": "Traced the eligibility and accrual setup to find where mid-year promotions fell through, built a new accrual with calculated fields that prorate time off from the promotion date, and wrote an SOP so HR has one documented process for these cases.",
+   "result": "Prorated Admin and Floating time off now follows the promotion date, and HR has a written SOP for every future mid-year promotion into management.",
+   "lesson": "A configuration fix lasts longer when it ships with an SOP: the next person can see what the system does and why."
+  },
+  {
    "tag": "Workday Core Connector · Treasury · Wells Fargo",
    "title": "Positive Pay integration with Wells Fargo",
    "problem": "METRO needed Positive Pay with Wells Fargo, so the bank checks every issued check against an approved list before paying it and the agency is protected from check fraud. Some supplier records stored part of the payee name in address line 1, so those checks would not match.",
@@ -466,9 +482,9 @@ button:focus-visible{outline:2px solid var(--line);outline-offset:2px}
   },
   {
    "when": "Oct 2024 to present",
-   "title": "Analyst mentoring and security SOPs",
+   "title": "Security SOPs",
    "place": "Santa Cruz METRO",
-   "note": "Mentor 2 analysts and serve as escalation point. Wrote SOPs for 30+ security configurations, reducing security-related tickets by 25%."
+   "note": "Wrote SOPs for 30+ security configurations, reducing security-related tickets by 25%."
   },
   {
    "when": "2022",
